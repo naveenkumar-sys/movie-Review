@@ -42,6 +42,11 @@ const MovieProvider = ({ children }) => {
   };
   //   console.log(ratings);
 
+  // when anything change it reset page to one 
+  useEffect(() => {
+    setPage(1);
+  }, [category, query, year]);
+
   // SINGLE EFFECT CONTROLS API
   useEffect(() => {
     let ignore = false;
