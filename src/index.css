@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .perspective {
+    perspective: 1200px;
+  }
+  .rotate-x-6 {
+    transform: rotateX(6deg);
+  }
+  .rotate-y-3 {
+    transform: rotateY(3deg);
+  }
+}
+
+@keyframes bannerSlide {
+  0% {
+    transform: translateX(0%);
+  }
+  33% {
+    transform: translateX(0%);
+  }
+  36% {
+    transform: translateX(-100%);
+  }
+  66% {
+    transform: translateX(-100%);
+  }
+  69% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(-200%);
+  }
+}
+
+.banner-slide {
+  width: 300%;
+  animation: bannerSlide 18s infinite ease-in-out;
+}
