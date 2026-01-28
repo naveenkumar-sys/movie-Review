@@ -11,6 +11,7 @@ const Home = () => {
   return (
     <section className="min-h-screen bg-[#0f111a] text-white">
       <div className="max-w-7xl mx-auto px-6 py-10">
+        <h1 className="text-3xl font-bold mb-6">Movie Explorer</h1>
         {!query.trim() && !loading && movies.length > 0 && (
           <HeroBanner movies={movies.slice(1, 6)} />
         )}
